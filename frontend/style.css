@@ -30,3 +30,34 @@ body {
 }
 
 /* ---- Your custom styles below ---- */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    color: blueviolet;
+}
+main {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(189, 38, 38, 0.1);
+}
+#average { /* Average price section -id */
+    text-align: center;
+    margin-bottom: 20px;
+}
+#average-value { /* Average price value -id -> maybe also colour codding can be implemented in HTML or js such as +50 yellow +100 red  */
+    
+    color: #bd2626;
+    align-items: center;
+}
+#medicine-form {
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    align-content: center;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(189, 38, 38, 0.1);
+}

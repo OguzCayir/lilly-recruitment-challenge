@@ -13,9 +13,22 @@
     <header>
         <h1>Medicine Tracker</h1>
     </header>
+    
+    <div id="average">
+        <h2> Average Price: <span id="average-value"></span> </h2>
+    </div>
+    
+    <form id="medicine-form">   
+            <input type="text" name="name" placeholder="Medicine Name" required>
+            <input type="number" name="price" placeholder="Medicine Price" step="0.01" required> > <!-- it doesnt allow us to put decimal if it is a number, so we add "step"- i learned it recently tbh-->
+            <button type="submit">Add Medicine</button>
+    </form>
+    
     <main>
-
+        <!-- will add paragraph<p> via js -->
+        <!-- it looks ugly but we can change it on next steps.-->
     </main>
+    
     <script src="script.js"></script>
 </body>
 </html>
